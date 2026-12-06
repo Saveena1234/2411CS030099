@@ -1,6 +1,6 @@
-# 2411CS030099
+# Daragani Saveena
 A web-based tourism booking system that allows users to explore destinations, book tours, and manage travel reservations.
-# 🌍 Tourism Management System (Java Full Stack)
+# 🌍 Tourism Management System 
 
 A full-stack Tourism Management System developed using Java technologies. This application allows users to browse travel destinations, view tour packages, register/login, and book trips through an easy-to-use interface.
 
